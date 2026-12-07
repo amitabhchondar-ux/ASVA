@@ -10,7 +10,7 @@
     "dev": "tsx src/simulator.ts"
   },
   "dependencies": {
-    "mqtt": "^5.10.1"
+    "mqtt": "^5.17.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.1",
